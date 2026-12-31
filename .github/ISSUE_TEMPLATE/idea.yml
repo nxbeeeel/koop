@@ -1,0 +1,17 @@
+name: Idea
+description: Suggest something that would make Koop better.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve for you?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+  - type: markdown
+    attributes:
+      value: "Koop stays offline, free and without accounts, ads or tracking. Ideas that need those will not fit."

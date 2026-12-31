@@ -1,0 +1,44 @@
+name: Bug report
+description: Something in Koop does not work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Please do not post health data, exports or personal details."
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and system version
+      placeholder: "e.g. iPhone 15, iOS 26.2 / Pixel 8, Android 16"
+    validations:
+      required: true
+  - type: dropdown
+    id: strap
+    attributes:
+      label: Strap generation
+      options: ["4.0", "5.0", "MG", "Not sure"]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Koop version
+      description: "You tab, at the bottom."
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      placeholder: "1. Opened Koop  2. Tapped ...  3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshots (optional)
+      description: "Crop or blur anything personal."
