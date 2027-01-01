@@ -84,9 +84,11 @@ Koop follows your phone's text size and has labels for VoiceOver and TalkBack. O
 
 If another app is connected to your strap, Koop tells you plainly and waits, rather than fighting over the connection.
 
-## Supported straps
+## Supported devices
 
 Works with WHOOP 4.0, 5.0 and MG straps. Koop is independent and is not made by, endorsed by, or connected with WHOOP.
+
+**Coming soon: any brand.** Any watch or ring that syncs to Apple Health (iPhone) or Health Connect (Android) will work with Koop. Koop reads what that device shares there, on your phone, with nothing sent anywhere. What each device gives you depends on what it shares.
 
 ---
 
