@@ -8,6 +8,16 @@
   </picture>
 </p>
 
+<p align="center"><b>Your strap. Your phone. Your data.</b></p>
+
+<p align="center">
+  <img alt="iPhone and Android" src="https://img.shields.io/badge/iPhone%20%C2%B7%20Android-1f2328?style=flat-square">
+  <img alt="Offline" src="https://img.shields.io/badge/offline-first-1f2328?style=flat-square">
+  <img alt="No account" src="https://img.shields.io/badge/account-none-1f2328?style=flat-square">
+  <img alt="Works with WHOOP 4.0, 5.0 and MG" src="https://img.shields.io/badge/works%20with-WHOOP%204.0%20%C2%B7%205.0%20%C2%B7%20MG-6b737b?style=flat-square">
+  <img alt="Any watch or ring, coming soon" src="https://img.shields.io/badge/any%20watch%20or%20ring-coming%20soon-6b737b?style=flat-square">
+</p>
+
 <p align="center">
   <b>Koop is a free companion app for your fitness strap.</b><br>
   Pair it over Bluetooth and see your sleep, recovery and effort on your phone.<br>
